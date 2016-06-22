@@ -2,6 +2,8 @@
 
 This project will list the movie based on year and show their details on click. Listing is done using http://api.themoviedb.org website. Details is being given by the combination of both http://api.themoviedb.org and http://www.omdbapi.com.
 
+Each page show list of 20 movies and more movies can be viewed by toggling over the buttons(next and previous). If movie is searched without year , alert will be generated.
+
 # Requirements
 
     npm install
